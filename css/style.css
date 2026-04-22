@@ -1,0 +1,34 @@
+
+:root {
+    --amarillo-clarita: #FFD700;
+    --blanco: #ffffff;
+    --oscuro: #212529;
+    --dorado: #b8860b;
+}
+
+body {
+    background-color: var(--blanco);
+    color: var(--oscuro);
+    font-family: 'Arial', sans-serif;
+}
+
+/* Semántica: Estilos para Header y Footer */
+header {
+    background-color: var(--amarillo-clarita);
+    padding: 50px 0;
+    text-align: center;
+}
+
+footer {
+    background-color: var(--oscuro);
+    color: var(--blanco);
+    padding: 30px 0;
+}
+
+/* Uso de Flexbox */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}

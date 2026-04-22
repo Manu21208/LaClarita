@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galería de fotos y videos de la granja La Clarita.">
+    <meta name="keywords" content="fotos gallinas, video granja, huevos frescos, producción">
+    <meta name="author" content="Manuela Lopez Osorio">
+    <meta property="og:title" content="La Clarita - Galería Multimedia">
+    <meta property="og:description" content="Conoce nuestras instalaciones y procesos en video.">
+    
+    <title>La Clarita | Galería</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container text-center py-4">
+            <h1>Galería Multimedia</h1>
+            <p>Nuestra esencia en imágenes y movimiento</p>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <div class="navbar-nav mx-auto">
+                <a class="nav-link" href="index.html">Inicio</a>
+                <a class="nav-link" href="informacion.html">Información</a>
+                <a class="nav-link active" href="galeria.html">Galería</a>
+                <a class="nav-link" href="tabla.html">Precios</a>
+                <a class="nav-link" href="contacto.html">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <h2 class="text-center mb-4">Nuestra Granja</h2>
+        
+        <div class="row g-4">
+            <div class="col-md-4 col-sm-6">
+                <figure class="figure border p-2 bg-white shadow-sm h-100">
+                    <img src="img/gallina-feliz.png" class="figure-img img-fluid rounded" alt="Gallina feliz en el campo">
+                    <figcaption class="figure-caption text-center">Gallinas felices al aire libre.</figcaption>
+                </figure>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <figure class="figure border p-2 bg-white shadow-sm h-100">
+                    <img src="img/huevos.jpeg" class="figure-img img-fluid rounded" alt="Canasta de huevos frescos">
+                    <figcaption class="figure-caption text-center">Nuestra producción de huevos.</figcaption>
+                </figure>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <figure class="figure border p-2 bg-white shadow-sm h-100">
+                    <img src="img/pollos.jpeg" class="figure-img img-fluid rounded" alt="Pollitos en crecimiento">
+                    <figcaption class="figure-caption text-center">Nuestros pollos en crecimiento.</figcaption>
+                </figure>
+            </div>
+        </div> <section class="mt-5 pt-5 border-top">
+            <h3 class="text-center mb-4">Video de Nuestro Proceso</h3>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="shadow rounded overflow-hidden bg-black">
+                        <video controls class="w-100" style="max-height: 500px;">
+                            <source src="img/gallinas.mp4" type="video/mp4">
+                            Tu navegador no soporta la reproducción de este video.
+                            <track kind="subtitles" srclang="es" label="Español">
+                        </video>
+                    </div>
+                    <p class="text-center mt-3 text-muted italic">
+                        <small> Gallinas en producción - Video grabado en el sitio de las gallinas.</small>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center py-4 bg-dark text-white">
+        <p>&copy; 2026 La Clarita - Emprendimiento Avícola</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

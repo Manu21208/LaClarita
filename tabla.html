@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Clarita | Lista de Precios</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="bg-warning text-center py-4">
+        <div class="container">
+            <h1 class="fw-bold">Nuestros Productos</h1>
+            <p>Precios actualizados y calidad garantizada</p>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <div class="navbar-nav mx-auto">
+                <a class="nav-link" href="index.html">Inicio</a>
+                <a class="nav-link" href="informacion.html">Información</a>
+                <a class="nav-link" href="galeria.html">Galería</a>
+                <a class="nav-link active" href="tabla.html">Precios</a>
+                <a class="nav-link" href="contacto.html">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <h2 class="text-center mb-4">Lista de Precios</h2>
+        
+        <div class="table-responsive shadow rounded">
+            <table class="table table-striped table-hover table-bordered mb-0">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">Producto</th>
+                        <th scope="col">Cantidad</th>
+                        <th scope="col">Precio (COP)</th>
+                        <th scope="col">Estado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Huevos Tipo AA</td>
+                        <td>Cubeta x 30</td>
+                        <td>$18.500</td>
+                        <td><span class="badge bg-success">Disponible</span></td>
+                    </tr>
+                    <tr>
+                        <td>Huevos Tipo A</td>
+                        <td>Cubeta x 30</td>
+                        <td>$16.500</td>
+                        <td><span class="badge bg-success">Disponible</span></td>
+                    </tr>
+                    <tr>
+                        <td>Pollo de Engorde</td>
+                        <td>Kilo</td>
+                        <td>$12.000</td>
+                        <td><span class="badge bg-warning text-dark">Poco stock</span></td>
+                    </tr>
+                    <tr>
+                        <td>Gallinaza</td>
+                        <td>Bulto x 40kg</td>
+                        <td>$25.000</td>
+                        <td><span class="badge bg-success">Disponible</span></td>
+                    </tr>
+                </tbody>
+                <tfoot class="table-light">
+                    <tr>
+                        <td colspan="4" class="text-center small">Los precios pueden variar según la temporada</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </main>
+
+    <footer class="text-center py-4 bg-dark text-white">
+        <p>&copy; 2026 La Clarita - Emprendimiento Avícola</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
